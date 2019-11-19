@@ -24,12 +24,19 @@ Autumn 2019
 # 1.0 Introduction
 Problem situation: Describe the general problem situation, by answering these and similar questions: What is the setting of the problem? Who are the direct and indirect stakeholders (see the Envisioning Cards). What values and tensions are in play for societies and individual people? What are the general issues at stake? What policy and ethical elements bear on the problem? What other work has been done in this area? How are building on this work? Why do you care about this problem and what motivates you to work on it?
 The stakeholders within this situation are the people who food prices are relevant to - those who have their quality of life or even survival fluctuate with food prices. The opposite stakeholders would be industries that affect those prices. Their values and quality of life over profitability may be in direct contrast with each other. It is the policymakers’ task to determine whether limiting industries or risking people’s livelihood are the beneficial choices for their constituency.
+
 What is the problem? Given a description of the problem situation, what is the specific problem? Aim for a clear, concise, and interesting statement of the problem. 
+
 There are varying levels of doubt about the effects or even existence of climate change. A typical counterpoint against climate change legislation is the fact that it limits industry, and by extension, the many affected by industry growth. However, these same people could suffer effects far outweighing those of industry limitation in the near future, yet the legitimacy of these effects is still struggling to be recognized in legislation.
+
 Why does it matter? Why does the problem matter? Why is it important? Who cares about it? 
+
 If the scope of climate change extends to food prices, then many countries will find themselves at an extreme disadvantage in the global market, and citizens of those countries that depend on their natural resources for food could go hungry, heavily increasing the need for a solution to world hunger. While it is already prevalent in the United States that a discrepancy exists between reasonably priced food and its quality, this change would create yet another opportunity for companies to wedge a gap between the upper class and the middle and lower class, creating more divide than our nation already faces.
+
 How will it be addressed? In general, how will you address the problem? In general, what kinds of data wrangling and information visualizations will be used? In general, who is the audience for your work? 
+
 Price records and temperature statistics within major cities in relatively similar climates can highlight any changes between the locations' average temperatures along with any similar trends that are found in the pricing of certain food commodities in the same time span. Monthly data will be used to account for seasonal price fluctuation, while various locations can serve to normalize data in the chance that local anomalies causes any possible observed changes. A steady increase in prices overall would point towards a long-term change influencing the production of food, thus driving the prices up. The data will have to be sorted to exclude observations in the two data sets that don’t fall under the same time span, in addition to any locations that aren’t used for the price comparison. The patterns revealed by the data will be for the general masses, however it is especially important to powerful food corporations and legislators to help them understand the impact of global climate change in our immediate future.
+
 # 2.0 Research questions 
 Given the problem situation and your discussion of the problem, what are the research questions that you tackle? Research questions are specific, tractable, and interesting.
 Is the price of food in major cities affected by global temperatures?
