@@ -1,7 +1,7 @@
 # Technical Report
-The technical report provides a complete description of this your project. It extends and deepens the material that was prepared in the project proposal.
+The technical report provides a complete description of this project. It extends and deepens the material that was prepared in the project proposal.
 The Shiny Application presents the visualizations and a straightforward user experience. The Technical Report, on the other hand, presents the details. 
-Your Shiny application and the README.md file on the GitHub Repository will each have a link to your technical report.
+The Shiny application and the README.md file on the GitHub Repository will each have a link to your technical report.
 
 * Project code name: TECC-F
 * Project title: The Effect of Climate Change on Food Prices
@@ -22,11 +22,11 @@ University of Washington
 Autumn 2019
 
 # 1.0 Introduction
-## Problem situation: Describe the general problem situation, by answering these and similar questions: What is the setting of the problem? Who are the direct and indirect stakeholders (see the Envisioning Cards). What values and tensions are in play for societies and individual people? What are the general issues at stake? What policy and ethical elements bear on the problem? What other work has been done in this area? How are building on this work? Why do you care about this problem and what motivates you to work on it?
+## Problem situation:
 
 The stakeholders within this situation are the people who food prices are relevant to - those who have their quality of life or even survival fluctuate with food prices. The opposite stakeholders would be industries that affect those prices. Their values and quality of life over profitability may be in direct contrast with each other. It is the policymakers’ task to determine whether limiting industries or risking people’s livelihood are the beneficial choices for their constituency.
 
-## What is the problem? Given a description of the problem situation, what is the specific problem? Aim for a clear, concise, and interesting statement of the problem. 
+## What is the problem? Given a description of the problem situation, what is the specific problem? 
 
 There are varying levels of doubt about the effects or even existence of climate change. A typical counterpoint against climate change legislation is the fact that it limits industry, and by extension, the many affected by industry growth. However, these same people could suffer effects far outweighing those of industry limitation in the near future, yet the legitimacy of these effects is still struggling to be recognized in legislation.
 
@@ -94,8 +94,8 @@ Primarily the research questions. Since we are testing the correlations between 
 In the project, we found ourselves wanting to compare many different types of crops in order to get a better picture of the effects of climate change, however, were unable to do so because of time constraints. In addition, comparing different times of the year, as opposed to solely June 1st of each year, would have also provided us with more credibility. At the same time, we believe that our consistency among variables such as time of year and crop are what makes the project reliable and appeals to the ease of readability for the user. From this, we learned how to apply Shiny to real-world scenarios and get results. From here, one may want to pursue using a different data set for food prices that goes back further in time and provide more cities in Europe and North America in order to see a more accurate trend.
 
 # References
-[Earth Surface Temperature Data](https://www.kaggle.com/berkeleyearth/climate-change-earth-surface-temperature-data)
-[Food Prices Dataframe](https://www.kaggle.com/jboysen/global-food-prices)
+* [Earth Surface Temperature Data](https://www.kaggle.com/berkeleyearth/climate-change-earth-surface-temperature-data)
+* [Food Prices Dataframe](https://www.kaggle.com/jboysen/global-food-prices)
 
 
 
