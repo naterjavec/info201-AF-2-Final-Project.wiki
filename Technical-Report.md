@@ -56,47 +56,46 @@ You refer to the appendix: Data Dictionary.
 You describe your approach for visualizing the data sets. This section should be quite closely linked to your research questions. You describe the specific choices you’ve made for visualizing the data
 5.0 Technical description of Shiny application
 You describe how your Shiny application is built. You describe its major components and how they work. Key questions to answer: 
+
 (1) How did you load your data (e.g., .csv file, API, etc.)?
 Both data sets were downloaded as .csv files
+
  (2) What major libraries did you use?
 Shiny for displaying the project on the webpage
-Dplyr for shorthand
-GGPlot for plotting
-Plotly for interactive plots
+* Dplyr for shorthand
+* GGPlot for plotting
+* Plotly for interactive plots
+
  (3) How did you organize your code (directories and code files)?
-app.R stores the Shiny App itself.
-Data folder contains the 2 dataframes to analyze
-P2analysis.R wrangles the data from dataframes
-Readme.md displays links to the project proposal and technical report
+
+* app.R stores the Shiny App itself.
+* Data folder contains the 2 dataframes to analyze
+* P2analysis.R wrangles the data from dataframes
+* Readme.md displays links to the project proposal and technical report
+
  (4) What questions, if any, will you be answering with statistical analysis/machine learning?
-6.0 Conclusion
+
+# 6.0 Conclusion
+
 In the project, we found ourselves wanting to compare many different types of crops in order to get a better picture of the effects of climate change, however, were unable to do so because of time constraints. In addition, comparing different times of the year, as opposed to solely June 1st of each year, would have also provided us with more credibility. At the same time, we believe that our consistency among variables such as time of year and crop are what makes the project reliable and appeals to the ease of readability for the user. From this, we learned how to apply Shiny to real-world scenarios and get results. From here, one may want to pursue using a different data set for food prices that goes back further in time and provide more cities in Europe and North America in order to see a more accurate trend.
-Acknowledgements
+
+# Acknowledgements
 Use this optional element to acknowledge anyone who substantially helped you with your project.
-References
+
+# References
 Please include all references at the end of the your report.
-Appendix 1: Data Dictionary
-In this appendix you should describe the variables that make up your data set, including: The name of the variable, a description of its meaning, the data type, and the measurement type. A suggestion format is a table such as this:
-Variable Description Data Type Measurement
-   
+
+# Appendix 1: Data Dictionary
+
+In this appendix you should describe the variables that make up your data set, including: The name of the variable, a description of its meaning, the data type, and the measurement type. 
+![](https://i.imgur.com/5kOFkIX.png)
 
 
 
 
-Variable Name
-Description
-Data Type
-Measurement Type
-Temperature
 
+# Appendix 2: Reflections
 
-
-Price
-
-
-
-
-Appendix 2: Reflections
 In this appendix each team member should write a personal reflection on the project [> 150 words]. Topics might include: What you learned, what you found satisfying/frustrating, what you would do differently in the future, how the project positioned you develop your identity for coder, thinker, and innovator, and so forth.
 
 Tyler:
