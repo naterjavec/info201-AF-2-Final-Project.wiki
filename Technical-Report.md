@@ -41,7 +41,9 @@ Price records and temperature statistics within major cities in relatively simil
 Given the problem situation and your discussion of the problem, what are the research questions that you tackle? Research questions are specific, tractable, and interesting.
 Is the price of food in major cities affected by global temperatures?
 Will climate change be a factor in raising food prices?
-**3.0 The data set(s)**
+
+# **3.0 The data set(s)**
+
 Climate Change:
     The data set was created by Berkeley Earth, who published it to allow people to form their own opinions about climate change by viewing the raw data themselves. This data set was found on Kaggle, having 1,048,576 rows or observations. Each observation has the city, country, longitude and latitude, date, average temperature, and average temperature uncertainty.
 Global Food Prices:
@@ -52,9 +54,13 @@ A weakness is that cities are the only locations considered, showcasing the impa
 Data wrangling. You discuss how you organized and cleaned your data. How did you reshape your data? How are missing values handled?
  Lima, Peru and Delhi, India were the locations picked for our first visualization, comparing the prices of maize and mustard oil respectively. Missing values were omitted.
 You refer to the appendix: Data Dictionary.
-4.0 Information visualizations
+
+# 4.0 Information visualizations
+
 You describe your approach for visualizing the data sets. This section should be quite closely linked to your research questions. You describe the specific choices you’ve made for visualizing the data
-5.0 Technical description of Shiny application
+
+# 5.0 Technical description of Shiny application
+
 You describe how your Shiny application is built. You describe its major components and how they work. Key questions to answer: 
 
 (1) How did you load your data (e.g., .csv file, API, etc.)?
