@@ -47,11 +47,11 @@ Given the problem situation and your discussion of the problem, what are the res
 
 # **3.0 The data set(s)**
 
-## Climate Change
+*  Climate Change
 
     The data set was created by Berkeley Earth, who published it to allow people to form their own opinions about climate change by viewing the raw data themselves. This data set was found on Kaggle, having 1,048,576 rows or observations. Each observation has the city, country, longitude and latitude, date, average temperature, and average temperature uncertainty.
 
-## Global Food Prices
+*  Global Food Prices
 
     Created by Jacob Boysen, this data set describes various commodity price changes throughout the last decade. The information for each observation includes the country, state, city name, commodity name, market type, unit of measurement along with an identification code for each. There’s also a currency name and amount, month and year. The data set was found on Kaggle, having 743,915 observations. 
 
